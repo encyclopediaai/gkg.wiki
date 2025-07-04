@@ -12,6 +12,7 @@ Welcome to the gkg wiki!
 <tr><td><b>Area served</b></td><td>Worldwide</td></tr>
 <tr><td><b>Products</b></td><td>Document tools, PDF utilities, Image converters, AI tools</td></tr>
 <tr><td><b>License</b></td><td>Freeware</td></tr>
+<tr><td><b>Website Name</b></td><td><a href="https://www.freedocumentmaker.com">Free Document Maker</a></td></tr>
 <tr><td><b>Website</b></td><td><a href="https://www.freedocumentmaker.com">freedocumentmaker.com</a></td></tr>
 </table>
 
